@@ -1,0 +1,9 @@
+[doc-repo]
+name = "doc-repo-devops"
+version = "0.1.0"
+description = "Reusable guidance docs for skill-manager and Kubernetes naming constraints."
+
+[[sources]]
+file = "kubernetes/naming-component-failures.md"
+id = "naming-component-failures"
+agents = ["claude", "codex", "gemini"]
